@@ -15,8 +15,8 @@ find = input("Search a name: ")
 result = contacts.get(find, "Not found")
 
 print("Number:", result)
-remove_name = input("Name: ")
-removed = contacts.pop(remove_name, "Not found")
+remove = input("Name: ")
+removed = contacts.pop(remove, "Not found")
 print("Removed:", removed)
 
 print("Names:", list(contacts.keys()))
